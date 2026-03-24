@@ -1,2 +1,50 @@
 # Open-AutoGLM-webui
-A WebUI for Open-AutoGLM, allowing users to control Android devices via browser without command line. (Open-AutoGLM 的网页端，允许用户通过浏览器控制安卓设备，无需命令行。)
+
+基于 **Open-AutoGLM** 开发的 Web 可视化操作界面。专为 Windows 用户设计，无需复杂部署，一键启动即可通过浏览器控制安卓设备。
+
+##  项目简介
+
+**Open-AutoGLM-webui** 是 [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) 的 Web 可视化界面实现。本项目旨在降低使用门槛，让用户无需复杂的命令行操作，即可通过浏览器直观地体验基于智谱 AI 技术的手机自动化任务。
+
+本软件专为 **Windows 用户** 设计，无需复杂部署，配置好基础环境后双击 `start.bat` 即可启动服务。
+
+##  环境要求
+
+在使用本软件前，请确保您的 **电脑端** 和 **手机端** 均满足以下条件。
+
+### 1. 电脑端 (PC)
+
+| 组件 | 版本/要求 | 说明 |
+|------|---------|------|
+| **操作系统** | **Windows 10 / 11** | 不支持 macOS 或 Linux |
+| **Python** | **3.10 或更高版本** | 必须配置到系统环境变量 PATH |
+| **ADB 工具** | Android Platform Tools | 需确保命令行可识别 `adb` 命令 |
+
+> **环境检查方法**：  
+> 打开命令提示符 (CMD)，分别输入以下命令，若能显示版本号则表示环境就绪：
+> ```cmd
+> python --version
+> adb version
+> ```
+
+### 2. 手机端 (Mobile)
+
+| 项目 | 要求 | 说明 |
+|------|------|------|
+| **系统** | Android 5.0 及以上 | 建议关闭省电模式 |
+| **调试模式** | **开启 USB 调试** | 位于“开发者选项”中 |
+| **必备应用** | **ADB Keyboard** | 需下载并设为默认输入法 |
+
+##  快速开始
+
+1. **连接设备**  
+   使用 USB 数据线将手机连接至电脑。
+
+2. **授权调试**  
+   首次连接时，手机端会弹出“允许 USB 调试吗？”的弹窗，请勾选“始终允许”并点击 **确定**。
+
+3. **启动服务**  
+   双击项目文件夹中的 **`start.bat`** 文件。
+
+4. **访问界面**  
+   等待命令行显示 `Running on http://127.0.0.1:xxxx` 类似提示后，打开浏览器访问该地址即可使用。
