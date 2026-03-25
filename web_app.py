@@ -125,12 +125,21 @@ HTML_TEMPLATE = '''
         .form-group {
             margin-bottom: 16px;
         }
-        
+
         .form-group label {
             display: block;
             font-size: 12px;
             color: rgba(255, 255, 255, 0.7);
             margin-bottom: 6px;
+        }
+
+        .device-select-wrapper {
+            display: flex;
+            align-items: center;
+        }
+
+        .device-select-wrapper select {
+            flex: 1;
         }
 
         .form-group input,
@@ -400,8 +409,11 @@ HTML_TEMPLATE = '''
                 
                 <div class="form-group">
                     <label>设备ID</label>
-                    <select id="deviceId">
-                    </select>
+                    <div class="device-select-wrapper">
+                        <select id="deviceId">
+                        </select>
+                        <button class="btn btn-outline" onclick="refreshDevices()" style="margin-left: 8px; width: auto; padding: 6px 12px;">刷新设备</button>
+                    </div>
                 </div>
 
                 <button class="btn" id="connectBtn" onclick="connect()">连接</button>
